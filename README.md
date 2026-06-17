@@ -2,6 +2,15 @@
 
 Query prediction markets from your terminal. Zero external dependencies.
 
+## Live Market Status
+
+![BTC](https://raw.githubusercontent.com/amerilain/kevin-badges/main/badges/btc.svg)
+![ETH](https://raw.githubusercontent.com/amerilain/kevin-badges/main/badges/eth.svg)
+![SOL](https://raw.githubusercontent.com/amerilain/kevin-badges/main/badges/sol.svg)
+![F&G](https://raw.githubusercontent.com/amerilain/kevin-badges/main/badges/fng.svg)
+![Regime](https://raw.githubusercontent.com/amerilain/kevin-badges/main/badges/regime.svg)  
+_Updated every 5 minutes_
+
 ## Quick Start
 ```bash
 python3 polymarket.py
